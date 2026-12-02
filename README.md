@@ -85,4 +85,4 @@
 
 <p align="center"><sub>Reelish on <a href="https://play.google.com/store/apps/details?id=com.hiren.simmerlite">Google Play</a> · more ships: <a href="https://aracalls.ca">ARA Calls</a> · <a href="https://thakoreh.github.io/apicaller/">apicaller</a> · <a href="https://github.com/thakoreh/lightstage">LightStage</a> · <a href="https://github.com/thakoreh/hermes-exploration-plugin">hermes-exploration-plugin</a></sub></p>
 
-<p align="center"><sub>Drawn in the ZazaG Dev design system · numbers redrawn every night by a GitHub Action · <a href="https://hirenthakore.com">hirenthakore.com</a></sub></p>
+<p align="center"><sub>numbers redrawn every night by a GitHub Action · <a href="https://hirenthakore.com">hirenthakore.com</a></sub></p>
